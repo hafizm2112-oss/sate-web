@@ -1,0 +1,88 @@
+.logo {
+  width: 200px;
+  height: auto;
+  margin: 20px;
+  border-radius: 10px; /* Opsional untuk sudut melengkung */
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+nav {
+  background-color: orange;
+  display: flex;
+  justify-content:center;
+  padding: 1rem;
+}
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  list-style: none;
+}
+nav ul li a {
+  text-decoration: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #191919;
+  font-weight: 600;
+}
+nav ul li a:hover {
+  color: #ffffff;
+}
+
+header {
+  background-image: url("https://cdn0-production-images-kly.akamaized.net/z2oNV_T87N5RkVH5cPoqIbHgGMw=/0x0/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/1692477/original/032172900_1503811094-2.jpg");
+  background-size: cover;
+  background-position: center;
+  color: rgb(248, 252, 248);
+  text-align: center;
+  padding: 20px;
+}
+h1 {
+  font-size: 2.5em;
+  margin: 20px 0;
+}
+
+h2 {
+  color: #ff5b00;
+  margin-top: 50px;
+  text-align: center;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+.menu-item {
+  background: white;
+  margin: 10px;
+  padding: 35px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  text-align: center;
+}
+.menu-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+.menu-item img:hover {
+  transform: scale(1.05);
+}
+.price {
+  font-weight: bold;
+  color: #ff5722;
+}
+footer {
+  background-color: #ff5b00;
+  color: white;
+  padding: 20x 5px;
+  text-align: center;
+  margin-top: 10px;
+}

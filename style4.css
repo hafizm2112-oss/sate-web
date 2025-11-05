@@ -1,0 +1,181 @@
+/* Umum */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fffaf5;
+  color: #333;
+  line-height: 1.6;
+}
+nav {
+  background-color: orange;
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  list-style: none;
+}
+nav ul li a {
+  text-decoration: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #191919;
+  font-weight: 600;
+}
+nav ul li a:hover {
+  color: #ffffff;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #ff4b2b, #ff8c42);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-style: italic;
+  font-size: 1.1em;
+}
+
+/* Bagian Kontak */
+.contact-section {
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #ff4b2b;
+  margin-bottom: 10px;
+}
+
+.contact-section p {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Grid Kontak */
+.contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.contact-info, .contact-form {
+  flex: 1;
+  min-width: 280px;
+}
+
+/* Informasi Kontak */
+.contact-info h3 {
+  color: #ff4b2b;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  margin: 10px 0;
+}
+
+.contact-info a {
+  color: #ff4b2b;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Formulir */
+.contact-form h3 {
+  color: #ff4b2b;
+  margin-bottom: 20px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 1em;
+}
+
+form input:focus, form textarea:focus {
+  border-color: #ff8c42;
+  outline: none;
+  box-shadow: 0 0 5px rgba(255, 140, 66, 0.3);
+}
+
+button {
+  background-color: #ff4b2b;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff6f3c;
+}
+
+/* Map */
+.map {
+  text-align: center;
+  margin: 60px 0;
+}
+
+.map h3 {
+  color: #ff4b2b;
+  margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 0.9em;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2em;
+  }
+
+  .contact-grid {
+    flex-direction: column;
+  }
+
+  .container {
+    padding: 25px;
+  }
+}
